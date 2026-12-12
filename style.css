@@ -1,0 +1,22 @@
+body {
+        font-family: Outfit;
+        min-height: 100vh;
+        background: url("Chimera.png");
+        background-repeat: no-repeat;
+        background-size: cover;
+        padding: 50px;
+    }
+
+h1 {
+    color: rgb(61, 3, 23);
+
+    margin: auto;
+    padding: 10px 15px 10px;
+    width: fit-content;
+
+    background-color: rgb(233, 96, 171);
+    border-radius: 100px;
+
+    box-shadow: 0px 10px #bb1b5e54;
+    box
+}
