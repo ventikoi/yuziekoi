@@ -1,24 +1,53 @@
-body {
-        font-family: Outfit;
-        min-height: 100vh;
-        background:
-            linear-gradient(rgba(0, 0, 0, 0.25)),
-            url("Chimera.png");
-        background-repeat: no-repeat;
-        background-size: 100%;
-        padding: 50px;
+html {
+    display: flex;
+    justify-content: center;
+
+    font-family: Outfit;
+    min-height: 100vh;
+    background:
+        linear-gradient(rgba(5, 0, 15, 0.534)),
+        url("Chimera.png");
+    background-repeat: no-repeat;
+    background-size: 100%;
+    padding: 50px;
     }
 
-h1 {
-    color: rgb(61, 3, 23);
-
+.title {
+    display: flex;
     margin: auto;
-    padding: 10px 15px 10px;
+
+    padding: 1px 25px;
+
+    color: rgb(255, 255, 255);
+
+    h1 {
+    font-size: 25px;
+    }
+
+    border-radius: 50px;
     width: fit-content;
+    backdrop-filter: blur(2.5px);
+    background-color: #00000023;
 
-    border-radius: 100px;
-    backdrop-filter: blur(10px);
+    box-shadow: 0px 10px 10px #00000083;
 
-    box-shadow: 0px 10px #bb1b5e54;
-    box
+    margin-bottom: 25px;
+}
+
+.center {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    padding: 1px 25px;
+
+    color: rgb(255, 255, 255);
+    
+    width: 500px;
+    border-radius: 50px;
+    backdrop-filter: blur(2.5px);
+    background-color: #00000023;
+
+    box-shadow: 0px 10px 10px #00000083;
 }
